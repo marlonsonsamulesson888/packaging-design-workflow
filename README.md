@@ -16,6 +16,9 @@
 
 只做局部改稿时从当前阶段开始，不重复已经确认的工作。没有图像或编辑工具时，技能会区分能够提供的方案和无法生成的成品。
 
+## 相关独立技能
+- [商品场景图保真与交付](skills/product-scene-fidelity/SKILL.md)：以实物参考校准造型、开合和尺度，再做商品场景图及交付验收。安装时只复制这一技能的同名子目录；本仓库的 MIT 许可适用。
+
 ## 可选配合
 [包装三维校对](https://github.com/marlonsonsamulesson888/packaging-3d-proofread) 和 [产品灯光库](https://github.com/marlonsonsamulesson888/product-lighting-library) 可独立安装；本仓库不复制其图片或代码，也不自动安装任何工具、字体或模型。
 
