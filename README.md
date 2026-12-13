@@ -19,6 +19,9 @@
 ## 相关独立技能
 - [商品场景图保真与交付](skills/product-scene-fidelity/SKILL.md)：以实物参考校准造型、开合和尺度，再做商品场景图及交付验收。安装时只复制这一技能的同名子目录；本仓库的 MIT 许可适用。
 
+- [包装效果图分工审核](skills/packaging-render-review/SKILL.md)：按结构、图文/产品、材质/摄影核成图，返修后复验；不替代印前放行。
+- [包装项目流程、任务分流与验收卡](references/production-review-workflow.md)：从现有阶段开工，分开记录视觉、结构与生产结论。
+
 ## 可选配合
 [包装三维校对](https://github.com/marlonsonsamulesson888/packaging-3d-proofread) 和 [产品灯光库](https://github.com/marlonsonsamulesson888/product-lighting-library) 可独立安装；本仓库不复制其图片或代码，也不自动安装任何工具、字体或模型。
 
