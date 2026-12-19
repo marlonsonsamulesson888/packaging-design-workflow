@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包装离线任务台</title><style>
+*{box-sizing:border-box}body{font:16px system-ui,sans-serif;background:#f4f3ec;color:#142e27;margin:0}main{max-width:800px;margin:32px auto;padding:24px;background:white;border-radius:18px}h1{margin:0 0 10px}label{display:block;margin:12px 0 4px}input,textarea,select,button{font:inherit;padding:8px;width:100%;border:1px solid #788c84;border-radius:6px}button{background:#234e41;color:white;margin:14px 0;cursor:pointer}textarea{min-height:180px}small{color:#334d46}</style>
+<main><h1>包装离线任务台</h1><p>生成审核任务单，交给你的设计流程执行。输入不会上传或保存。</p>
+<form id="task"><label for="mode">工作</label><select id="mode"><option value="design">包装设计与审稿</option><option value="vector">图片转矢量验收</option></select><label for="sku">项目代号</label><input id="sku" placeholder="例如：DEMO-01" maxlength="100"><label for="source">批准依据（可不填）</label><input id="source" placeholder="例如：版本、文案或刀模编号" maxlength="300"><button type="submit">生成任务单</button></form>
+<label for="result">结果（可复制）</label><textarea id="result" readonly aria-live="polite"></textarea><small>本工具不会生成刀模、色版或生产批准，也不会调用设计软件。</small> · <a href="fold-demo.html">虚构折叠演示</a></main>
+<script>
+const by=id=>document.getElementById(id);
+const rules={design:['锁定结构与面位','逐面对照展开图和 3D；缺面标补绘／待核','比较局部工艺，背景和光线固定','分开交看稿、母稿、结构与工艺版'],vector:['按文字和条码、插画和细线、渐变和反光、结构与工艺四路处理','检查路径、字体、真实尺寸与无意位图','保留批准原稿，在目标软件重开验证']};
+by('task').addEventListener('submit',e=>{e.preventDefault();const mode=by('mode').value,sku=by('sku').value.trim()||'未填',src=by('source').value.trim();by('result').value=['项目：'+sku,'依据：'+(src||'待确认'),...rules[mode].map((x,i)=>(i+1)+'. '+x),'状态：审核草稿，不可送印'].join('\n');});
+</script></html>
